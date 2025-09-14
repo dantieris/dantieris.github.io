@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio de Desenvolvedor</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f6fa;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 2rem 0 1.5rem 0;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+            color: #b2bec3;
+        }
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+            padding: 2rem;
+        }
+        section {
+            margin-bottom: 2.5rem;
+        }
+        h2 {
+            color: #222f3e;
+            margin-bottom: 1rem;
+            font-size: 1.6rem;
+        }
+        .produto {
+            display: flex;
+            align-items: flex-start;
+            gap: 2rem;
+            background: #f1f2f6;
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        .produto img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 16px;
+            background: #dfe4ea;
+        }
+        .produto-info {
+            flex: 1;
+        }
+        .produto-titulo {
+            font-size: 1.3rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+        .produto-descricao {
+            color: #636e72;
+            margin-bottom: 0.5rem;
+        }
+        .produto-plataforma {
+            font-size: 0.95rem;
+            color: #0984e3;
+            font-weight: 500;
+        }
+        footer {
+            text-align: center;
+            color: #636e72;
+            padding: 1.5rem 0;
+            font-size: 1rem;
+        }
+        @media (max-width: 600px) {
+            main {
+                padding: 1rem;
+            }
+            .produto {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            .produto img {
+                width: 100%;
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Dantiéris Castilhos Rabelini</h1>
+        <p>Senior Software Engineer</p>
+    </header>
+    <main>
+        <section>
+            <h2>About me</h2>
+            <p>Hi, I’m Dantiéris Rabelini, Senior Software Engineer with over 10 years of experience in full-stack development and scalable systems. I’ve built solutions from e-commerce platforms to high-traffic streaming services, with strong expertise in Node.js, React, REST/GraphQL APIs, and cloud technologies.</p>
+        </section>
+        <section>
+            <h2>Contact</h2>
+            <p>Email: dantieris@gmail.com</p>
+            <p>LinkedIn: <a href="https://linkedin.com/in/dantieris-castilhos-rabelini">link</a></p>
+        </section>
+        <section>
+            <h2>Featured Product</h2>
+            <div class="produto">
+                <img src="https://placehold.co/120x120?text=App+iOS" alt="App iOS">
+                <div class="produto-info">
+                    <div class="produto-titulo">Levelist</div>
+                    <div class="produto-descricao">Todo minimalista.</div>
+                    <div class="produto-plataforma">Disponível para: iOS</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Dantiéris Castilhos Rabelini. Todos os direitos reservados.
+    </footer>
+</body>
+</html>
